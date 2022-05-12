@@ -16,7 +16,7 @@
   },
   "homepage": "https://github.com/pancakeswap/pancake-toolkit#readme",
   "scripts": {
-    "build": "lerna run build",
+    "build": "node init && lerna run build",
     "test": "lerna run test",
     "lint": "lerna run lint",
     "format:check": "lerna run format:check",

@@ -7,8 +7,8 @@
   "license": "MIT",
   "repository": "https://github.com/pancakeswap/pancake-toolkit/tree/master/packages/pancake-profile-sdk",
   "scripts": {
-    "build": "rm -rf ./dist && rollup -c && tsc -d --emitDeclarationOnly --declarationDir dist",
-    "start": "yarn build && node ./dist",
+    "build": "node init && rm -rf ./dist && rollup -c && tsc -d --emitDeclarationOnly --declarationDir dist",
+    "start": "node init && yarn build && node ./dist",
     "test": "jest",
     "test:coverage": "jest --collectCoverage",
     "lint": "eslint 'src/**/*.{js,jsx,ts,tsx}'",
